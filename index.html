@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SweepNeo — Dọn dẹp máy tính an toàn cho Windows & macOS</title>
+  <link rel="icon" href="logo.jpg" />
+  <meta name="description" content="SweepNeo là công cụ dọn rác, giải phóng ổ cứng an toàn (mặc định chuyển vào Thùng rác), không quảng cáo, không chạy ngầm — phát triển bởi NeoC (cuongthethoi.com)." />
+  <style>
+    :root {
+      --bg: #05070e;
+      --surface: rgba(15, 22, 38, 0.72);
+      --surface-2: rgba(26, 36, 58, 0.65);
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --accent: #22d3ee;
+      --gold: #f5c96b;
+      --success: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      background: rgba(11, 17, 32, 0.9);
+      backdrop-filter: blur(10px);
+      z-index: 50;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; }
+    .brand-dot {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      display: grid; place-items: center; font-size: 17px;
+    }
+    .nav-links { display: flex; align-items: center; gap: 14px; font-size: 14px; color: var(--muted); }
+    .nav-links a:hover { color: var(--text); }
+    .lang-btn {
+      background: var(--surface-2); border: 1px solid var(--border);
+      color: var(--text); border-radius: 8px; padding: 5px 10px; font-weight: 600; cursor: pointer;
+    }
+
+    .hero { padding: 72px 0 56px; text-align: center; }
+    .badge {
+      display: inline-block; padding: 5px 14px; border-radius: 99px;
+      background: rgba(16, 185, 129, 0.14); color: var(--success);
+      font-size: 13px; font-weight: 600; margin-bottom: 18px;
+    }
+    .hero h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.15; font-weight: 800; margin-bottom: 18px; }
+    .hero h1 span { background: linear-gradient(90deg, #60a5fa, #22d3ee); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero p { max-width: 680px; margin: 0 auto 28px; color: var(--muted); font-size: 17px; }
+    .cta-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 22px; border-radius: 12px; font-weight: 700; font-size: 15px;
+      transition: transform 0.12s, opacity 0.15s;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary { background: linear-gradient(135deg, var(--primary), var(--accent)); color: #fff; }
+    .btn-dark { background: var(--surface-2); border: 1px solid var(--border); color: var(--text); }
+    .btn-gold { background: linear-gradient(135deg, #f59e0b, #d97706); color: #fff; }
+
+    section { padding: 52px 0; }
+    .sec-head { text-align: center; margin-bottom: 34px; }
+    .sec-head h2 { font-size: 28px; font-weight: 800; margin-bottom: 8px; }
+    .sec-head p { color: var(--muted); max-width: 620px; margin: 0 auto; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 22px;
+    }
+    .card h3 { font-size: 17px; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 14.5px; }
+    .support-card {
+      background: linear-gradient(180deg, rgba(245, 158, 11, 0.08), var(--surface));
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 18px; padding: 28px; text-align: center;
+    }
+    .support-actions { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    footer a { color: #60a5fa; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img src="logo.jpg" alt="SweepNeo" style="width:36px;height:36px;border-radius:10px;border:1px solid rgba(245,201,107,0.38);object-fit:cover" />
+        <span>Sweep<span style="background:linear-gradient(90deg,#38bdf8,#f5c96b);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Neo</span></span>
+      </div>
+      <div class="nav-links">
+        <a href="#features" data-vi="Tính năng" data-en="Features">Tính năng</a>
+        <a href="#support" data-vi="Ủng hộ" data-en="Support">Ủng hộ</a>
+        <a href="https://www.cuongthethoi.com" target="_blank" rel="noopener">cuongthethoi.com</a>
+        <button class="lang-btn" id="btnToggleLang">🇻🇳 VI</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="badge" data-vi="🛡️ An toàn vào Thùng rác · Không quảng cáo · Không chạy ngầm" data-en="🛡️ Trash by Default · Zero Ads · Zero Background Bloat">
+          🛡️ An toàn vào Thùng rác · Không quảng cáo · Không chạy ngầm
+        </div>
+        <h1 data-vi="Dọn dẹp máy tính <span>nhẹ tênh, an toàn</span> chỉ với 1 chạm" data-en="Clean your PC <span>safely & effortlessly</span> in one click">
+          Dọn dẹp máy tính <span>nhẹ tênh, an toàn</span> chỉ với 1 chạm
+        </h1>
+        <p data-vi="SweepNeo giúp bạn giải phóng hàng chục GB bộ nhớ đệm Windows, trình duyệt, ứng dụng dựng phim và công cụ lập trình — tuyệt đối giữ nguyên mật khẩu và tài liệu cá nhân." data-en="SweepNeo reclaims gigabytes of Windows, browser, video editing, and developer caches — while keeping your passwords, logins, and personal files untouched.">
+          SweepNeo giúp bạn giải phóng hàng chục GB bộ nhớ đệm Windows, trình duyệt, ứng dụng dựng phim và công cụ lập trình — tuyệt đối giữ nguyên mật khẩu và tài liệu cá nhân.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/cuongneo/SweepNeo/releases/latest/download/SweepNeo_Setup_v1.0.0.exe" target="_blank" rel="noopener" data-vi="⬇️ Tải SweepNeo Setup cho Windows (v1.0.0)" data-en="⬇️ Download SweepNeo Setup for Windows (v1.0.0)">
+            ⬇️ Tải SweepNeo Setup cho Windows (v1.0.0)
+          </a>
+          <a class="btn btn-dark" href="#features" data-vi="🍏 Bản macOS (Sắp ra mắt)" data-en="🍏 macOS Edition (Coming Soon)">
+            🍏 Bản macOS (Sắp ra mắt)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <div class="sec-head">
+          <h2 data-vi="Mở lên là hiểu & dùng được ngay" data-en="Simple enough to use in 10 seconds">Mở lên là hiểu &amp; dùng được ngay</h2>
+          <p data-vi="Không nhồi nhét hàng chục nút kỹ thuật rối rắm, không dọa lỗi Registry giả." data-en="No confusing technical checkboxes, no fake Registry scareware.">
+            Không nhồi nhét hàng chục nút kỹ thuật rối rắm, không dọa lỗi Registry giả.
+          </p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3 data-vi="🏠 Quét nhanh 1 chạm" data-en="🏠 One-Click Quick Sweep">🏠 Quét nhanh 1 chạm</h3>
+            <p data-vi="Hiển thị rõ dung lượng từng ổ đĩa và tổng số GB rác an toàn có thể giải phóng ngay." data-en="Clear disk usage overview and instant safe-junk summary in seconds.">
+              Hiển thị rõ dung lượng từng ổ đĩa và tổng số GB rác an toàn có thể giải phóng ngay.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-vi="🛡️ Mặc định chuyển vào Thùng rác" data-en="🛡️ Recycle Bin by Default">🛡️ Mặc định chuyển vào Thùng rác</h3>
+            <p data-vi="Mọi file đã dọn đều nằm trong Thùng rác để khôi phục nếu cần, tự động bỏ qua file đang mở." data-en="Cleaned items go straight to the Recycle Bin so you can undo anytime; in-use files are skipped.">
+              Mọi file đã dọn đều nằm trong Thùng rác để khôi phục nếu cần, tự động bỏ qua file đang mở.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-vi="🎬 Dọn trúng chỗ nặng thật sự" data-en="🎬 Targets Real Space Hogs">🎬 Dọn trúng chỗ nặng thật sự</h3>
+            <p data-vi="Hỗ trợ Windows Temp, Chrome/Edge/Cốc Cốc, CapCut, Adobe Premiere, Zalo, Telegram, pip/npm, VS Code." data-en="Covers Windows Temp, browsers, CapCut, Adobe Media Cache, Zalo/Telegram/Discord, pip/npm, VS Code.">
+              Hỗ trợ Windows Temp, Chrome/Edge/Cốc Cốc, CapCut, Adobe Premiere, Zalo, Telegram, pip/npm, VS Code.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-vi="📊 Soi file dung lượng lớn" data-en="📊 Large Files Finder">📊 Soi file dung lượng lớn</h3>
+            <p data-vi="Tìm nhanh video, file nén hoặc bộ cài đặt nặng quên xóa trên bất kỳ ổ đĩa nào." data-en="Quickly spot forgotten videos, archives, or installers taking up your drive.">
+              Tìm nhanh video, file nén hoặc bộ cài đặt nặng quên xóa trên bất kỳ ổ đĩa nào.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-vi="🚀 Quản lý khởi động cùng máy" data-en="🚀 Startup Apps Manager">🚀 Quản lý khởi động cùng máy</h3>
+            <p data-vi="Bật/tắt các ứng dụng tự mở khi bật Windows với sao lưu an toàn để hoàn tác 1 chạm." data-en="Toggle Windows startup apps cleanly with instant one-click restore.">
+              Bật/tắt các ứng dụng tự mở khi bật Windows với sao lưu an toàn để hoàn tác 1 chạm.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-vi="🔒 Không quảng cáo, không theo dõi" data-en="🔒 Zero Ads, Zero Tracking">🔒 Không quảng cáo, không theo dõi</h3>
+            <p data-vi="Chạy hoàn toàn trên máy tính của bạn, không thu thập dữ liệu, không tạo tài khoản." data-en="Runs 100% locally on your machine with zero telemetry and no account required.">
+              Chạy hoàn toàn trên máy tính của bạn, không thu thập dữ liệu, không tạo tài khoản.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="support">
+      <div class="container">
+        <div class="support-card">
+          <h2 data-vi="☕ Ủng hộ dự án SweepNeo" data-en="☕ Support SweepNeo">☕ Ủng hộ dự án SweepNeo</h2>
+          <p style="color:var(--muted);max-width:600px;margin:10px auto 0" data-vi="SweepNeo được phát triển bởi NeoC và chia sẻ miễn phí cho cộng đồng. Nếu công cụ giúp máy bạn nhẹ hơn, mời tác giả một ly cà phê để duy trì các bản cập nhật Windows & macOS nhé!" data-en="SweepNeo is built by NeoC and shared free for the community. If it freed up your drive, consider buying the author a coffee to support upcoming Windows & macOS updates!">
+            SweepNeo được phát triển bởi NeoC và chia sẻ miễn phí cho cộng đồng. Nếu công cụ giúp máy bạn nhẹ hơn, mời tác giả một ly cà phê để duy trì các bản cập nhật Windows &amp; macOS nhé!
+          </p>
+          <div class="support-actions">
+            <a class="btn btn-gold" href="https://www.cuongthethoi.com/" target="_blank" rel="noopener">☕ Ủng hộ qua cuongthethoi.com (QR)</a>
+            <a class="btn btn-dark" href="https://buymeacoffee.com/cuongthethoi" target="_blank" rel="noopener">☕ Buy Me a Coffee</a>
+            <a class="btn btn-dark" href="https://paypal.me/cuongneo" target="_blank" rel="noopener">💙 PayPal</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>SweepNeo</strong> · Phát triển bởi <a href="https://www.cuongthethoi.com" target="_blank" rel="noopener">NeoC (cuongthethoi.com)</a> · <a href="https://github.com/cuongneo/SweepNeo" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script>
+    let lang = "vi";
+    const btn = document.getElementById("btnToggleLang");
+    btn.addEventListener("click", () => {
+      lang = lang === "vi" ? "en" : "vi";
+      btn.textContent = lang === "vi" ? "🇻🇳 VI" : "🇬🇧 EN";
+      document.querySelectorAll("[data-vi]").forEach((el) => {
+        el.innerHTML = el.getAttribute("data-" + lang);
+      });
+    });
+  </script>
+</body>
+</html>
