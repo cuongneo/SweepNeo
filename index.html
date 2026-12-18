@@ -44,7 +44,7 @@
         "applicationCategory": "UtilitiesApplication",
         "softwareVersion": "1.0.0",
         "url": "https://sweepneo.cuongthethoi.com/",
-        "downloadUrl": "https://github.com/cuongneo/SweepNeo/releases/latest/download/SweepNeo_Setup_v1.0.0.exe",
+        "downloadUrl": "https://github.com/cuongneo/SweepNeo/releases/latest",
         "image": "https://sweepneo.cuongthethoi.com/images/preview-2mode.jpg",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "author": { "@type": "Person", "name": "NeoC", "url": "https://www.cuongthethoi.com" },
@@ -484,14 +484,14 @@
         </nav>
         <div class="nav-right">
           <button class="lang-btn" id="btnToggleLang" aria-label="Đổi ngôn ngữ">🇻🇳 VI</button>
-          <a class="btn btn-primary btn-sm" href="https://github.com/cuongneo/SweepNeo/releases/latest/download/SweepNeo_Setup_v1.0.0.exe" data-vi="⬇️ Tải v1.0.0" data-en="⬇️ Download v1.0.0">⬇️ Tải v1.0.0</a>
+          <a class="btn btn-primary btn-sm" href="#download" data-vi="⬇️ Tải v1.0.0" data-en="⬇️ Download v1.0.0">⬇️ Tải v1.0.0</a>
         </div>
       </div>
     </header>
 
     <main>
-      <!-- HERO -->
-      <section class="hero">
+      <!-- HERO & DOWNLOAD -->
+      <section class="hero" id="download" style="scroll-margin-top: 72px;">
         <div class="container">
           <div class="hero-pill">
             <span class="pulse-dot"></span>
@@ -581,7 +581,7 @@
                 <div class="demo-actions">
                   <button class="btn btn-primary btn-sm" id="btnDemoScan" data-vi="🔍 Quét thử (Demo)" data-en="🔍 Run Demo Scan">🔍 Quét thử (Demo)</button>
                   <button class="btn btn-emerald btn-sm" id="btnDemoClean" style="display:none" data-vi="🧹 Dọn vào Thùng rác (4,77 GB)" data-en="🧹 Move 4.77 GB to Recycle Bin">🧹 Dọn vào Thùng rác (4,77 GB)</button>
-                  <a class="btn btn-glass btn-sm" href="https://github.com/cuongneo/SweepNeo/releases/latest/download/SweepNeo_Setup_v1.0.0.exe" data-vi="⬇️ Tải bản thật cho Windows" data-en="⬇️ Download Real App">⬇️ Tải bản thật cho Windows</a>
+                  <a class="btn btn-glass btn-sm" href="#download" data-vi="⬇️ Tải bản thật (Win / Mac)" data-en="⬇️ Download Real App (Win / Mac)">⬇️ Tải bản thật (Win / Mac)</a>
                 </div>
               </div>
             </div>
@@ -818,7 +818,7 @@
               <a class="btn btn-gold" href="https://www.cuongthethoi.com/" target="_blank" rel="noopener">☕ Ủng hộ qua cuongthethoi.com (QR)</a>
               <a class="btn btn-glass" href="https://buymeacoffee.com/cuongthethoi" target="_blank" rel="noopener">☕ Buy Me a Coffee</a>
               <a class="btn btn-glass" href="https://paypal.me/cuongneo" target="_blank" rel="noopener">💙 PayPal</a>
-              <a class="btn btn-primary" href="https://github.com/cuongneo/SweepNeo/releases/latest/download/SweepNeo_Setup_v1.0.0.exe" data-vi="⬇️ Tải SweepNeo ngay" data-en="⬇️ Download SweepNeo">⬇️ Tải SweepNeo ngay</a>
+              <a class="btn btn-primary" href="#download" data-vi="⬇️ Tải SweepNeo ngay" data-en="⬇️ Download SweepNeo">⬇️ Tải SweepNeo ngay</a>
             </div>
           </div>
         </div>
@@ -965,8 +965,8 @@
         });
         demoHeading.textContent = lang === "vi" ? "✅ Đã giải phóng 4,77 GB vào Thùng rác!" : "✅ Reclaimed 4.77 GB to Recycle Bin!";
         demoDesc.textContent = lang === "vi"
-          ? "Máy tính nhẹ tênh — lỡ cần vẫn mở Thùng rác khôi phục lại 100%. Tải bản thật cho Windows ngay!"
-          : "All clean and 100% undoable from Recycle Bin. Download the real Windows app now!";
+          ? "Máy tính nhẹ tênh — lỡ cần vẫn mở Thùng rác khôi phục lại 100%. Chọn bản Windows hoặc macOS ở mục Tải về ngay!"
+          : "All clean and 100% undoable from Recycle Bin. Choose Windows or macOS in the Download section now!";
         btnDemoClean.style.display = "none";
         btnDemoClean.disabled = false;
       }, 850);
