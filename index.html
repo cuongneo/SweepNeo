@@ -138,35 +138,46 @@
     .wrap { position: relative; z-index: 1; }
     .container { max-width: 1140px; margin: 0 auto; padding: 0 22px; }
 
-    /* Sticky Navbar */
-    header {
+    /* Sticky Navbar — Đồng bộ 100% cấu trúc & kích thước KeepDriveNeo */
+    header.nav {
       position: sticky; top: 0; z-index: 80;
-      background: rgba(3, 5, 12, 0.78);
-      backdrop-filter: blur(20px);
+      background: rgba(5, 8, 17, 0.82);
+      backdrop-filter: blur(18px) saturate(165%);
+      -webkit-backdrop-filter: blur(18px) saturate(165%);
       border-bottom: 1px solid var(--border);
     }
-    .nav { display: flex; justify-content: space-between; align-items: center; height: 68px; gap: 16px; max-width: 1220px; }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; letter-spacing: -0.4px; flex-shrink: 0; white-space: nowrap; }
+    .nav-inner {
+      max-width: 1220px; height: 68px;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px; color: #fff;
+      font-weight: 800; font-size: 17.5px; letter-spacing: -0.3px;
+      flex-shrink: 0; white-space: nowrap;
+    }
+    .brand:hover { color: #fff; }
     .brand img {
       width: 36px; height: 36px; border-radius: 10px; object-fit: contain;
       filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.35));
     }
-    .brand span.accent {
-      background: linear-gradient(90deg, var(--cyan), var(--gold));
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    .brand small {
+      display: block; font-size: 11px; font-weight: 600; color: var(--muted);
+      letter-spacing: 0; line-height: 1.25;
     }
-    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 14px; color: var(--muted); font-weight: 500; flex-wrap: nowrap; }
-    .nav-links a { transition: color 0.15s; white-space: nowrap; }
-    .nav-links a:hover { color: var(--text); }
-    .nav-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
-    .nav-right .btn { white-space: nowrap; border-radius: 10px; padding: 7.5px 12.5px; font-size: 13px; }
-    .lang-btn {
-      background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border);
-      color: #e2e8f0; border-radius: 10px; padding: 7.5px 12px;
-      font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap;
-      transition: border-color 0.15s, background 0.15s;
+    .nav-links {
+      display: flex; align-items: center; gap: 22px;
+      font-size: 14px; color: #94a3b8; font-weight: 500; flex-wrap: nowrap;
     }
-    .lang-btn:hover { border-color: var(--border-glow); background: rgba(255, 255, 255, 0.1); }
+    .nav-links a { transition: color 0.18s ease; white-space: nowrap; padding: 6px 2px; }
+    .nav-links a:hover { color: #f8fafc; }
+    .nav-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .nav-actions .btn { white-space: nowrap; border-radius: 10px; padding: 7.5px 12.5px; font-size: 13px; }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.05); color: #e2e8f0; border-color: var(--border);
+    }
+    .btn-ghost:hover {
+      color: #fff; background: rgba(255, 255, 255, 0.11); border-color: rgba(148, 163, 184, 0.32);
+    }
 
     /* Buttons */
     .btn {
@@ -472,7 +483,7 @@
     .lightbox.open { display: grid; }
     .lightbox img { max-width: 94vw; max-height: 88vh; border-radius: 18px; border: 1px solid var(--border-glow); }
 
-    @media (max-width: 1060px) {
+    @media (max-width: 1140px) {
       .nav-links { display: none; }
     }
     @media (max-width: 920px) {
@@ -482,10 +493,24 @@
       .web-broom-widget { right: 12px; bottom: 12px; }
       .web-broom-img { width: 68px; height: 68px; }
     }
+    @media (max-width: 680px) {
+      .container { padding: 0 14px; }
+      .nav-inner { height: auto; padding: 10px 0; flex-wrap: wrap; row-gap: 8px; column-gap: 8px; }
+      .brand { font-size: 16px; gap: 9px; flex: 1 1 100%; min-width: 0; }
+      .brand img { width: 32px; height: 32px; border-radius: 8px; }
+      .brand small { font-size: 10.5px; }
+      .nav-actions { width: 100%; display: flex; align-items: center; gap: 6px; flex-wrap: nowrap; }
+      .nav-actions .btn-sm { padding: 7px 10px; font-size: 12.5px; gap: 5px; }
+      .nav-actions .btn-home-brand { flex: 1 1 auto; min-width: 0; }
+      .nav-actions #btnToggleLang { flex: 0 0 auto; }
+      .nav-actions .btn-primary { flex: 1 1 auto; min-width: 0; }
+      .hero { padding-top: 38px; }
+    }
     @media (max-width: 520px) {
-      .btn-home-brand span { display: none; }
-      .hero { padding-top: 44px; }
       .stats-strip { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 370px) {
+      .nav-actions .btn-sm { padding: 6px 7px; font-size: 11.5px; gap: 4px; }
     }
   </style>
 </head>
@@ -499,24 +524,27 @@
   </div>
 
   <div class="wrap">
-    <header>
-      <div class="container nav">
-        <a href="#" class="brand">
-          <img src="images/icon_app.png" alt="SweepNeo Logo" />
-          <span>Sweep<span class="accent">Neo</span></span>
+    <header class="nav">
+      <div class="container nav-inner">
+        <a href="#download" class="brand" aria-label="SweepNeo Home">
+          <img src="images/icon_app.png" alt="SweepNeo Logo" width="36" height="36" />
+          <div>
+            SweepNeo
+            <small>v1.1.0 · Windows &amp; macOS</small>
+          </div>
         </a>
-        <nav class="nav-links">
-          <a href="#demo" data-vi="Dùng thử" data-en="Live Demo">Dùng thử</a>
-          <a href="#preview" data-vi="Giao diện" data-en="Preview">Giao diện</a>
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#demo" data-vi="Dùng thử" data-en="Demo">Dùng thử</a>
+          <a href="#preview" data-vi="Giao diện" data-en="Screenshots">Giao diện</a>
           <a href="#features" data-vi="Tính năng" data-en="Features">Tính năng</a>
           <a href="#compare" data-vi="So sánh" data-en="Compare">So sánh</a>
           <a href="#faq" data-vi="Hỏi đáp" data-en="FAQ">Hỏi đáp</a>
           <a href="#support" data-vi="Ủng hộ" data-en="Support">Ủng hộ</a>
         </nav>
-        <div class="nav-right">
+        <div class="nav-actions">
           <a class="btn btn-home-brand btn-sm" href="https://www.cuongthethoi.com" target="_blank" rel="noopener" title="Về trang chủ Cường ThếThôi">🏠 <span>cuongthethoi.com</span></a>
-          <button class="lang-btn" id="btnToggleLang" aria-label="Đổi ngôn ngữ">🇻🇳 VI</button>
-          <a class="btn btn-primary btn-sm" href="#download" data-vi="⬇️ Tải v1.1.0" data-en="⬇️ Download v1.1.0">⬇️ Tải v1.1.0</a>
+          <button class="btn btn-ghost btn-sm" id="btnToggleLang" type="button" aria-label="Đổi ngôn ngữ">🇻🇳 VI</button>
+          <a class="btn btn-primary btn-sm" href="#download" data-vi="⬇️ Tải miễn phí" data-en="⬇️ Free Download">⬇️ Tải miễn phí</a>
         </div>
       </div>
     </header>
