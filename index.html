@@ -145,26 +145,28 @@
       backdrop-filter: blur(20px);
       border-bottom: 1px solid var(--border);
     }
-    .nav { display: flex; justify-content: space-between; align-items: center; height: 70px; gap: 16px; }
-    .brand { display: flex; align-items: center; gap: 11px; font-weight: 800; font-size: 19px; letter-spacing: -0.4px; }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 68px; gap: 16px; max-width: 1220px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; letter-spacing: -0.4px; flex-shrink: 0; white-space: nowrap; }
     .brand img {
-      width: 38px; height: 38px; border-radius: 10px; object-fit: contain;
+      width: 36px; height: 36px; border-radius: 10px; object-fit: contain;
       filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.35));
     }
     .brand span.accent {
       background: linear-gradient(90deg, var(--cyan), var(--gold));
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 14px; color: var(--muted); font-weight: 500; }
-    .nav-links a { transition: color 0.15s; }
+    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 14px; color: var(--muted); font-weight: 500; flex-wrap: nowrap; }
+    .nav-links a { transition: color 0.15s; white-space: nowrap; }
     .nav-links a:hover { color: var(--text); }
-    .nav-right { display: flex; align-items: center; gap: 10px; }
+    .nav-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .nav-right .btn { white-space: nowrap; border-radius: 10px; padding: 7.5px 12.5px; font-size: 13px; }
     .lang-btn {
-      background: var(--glass-soft); border: 1px solid var(--border);
-      color: var(--text); border-radius: 10px; padding: 7px 12px;
-      font-size: 13px; font-weight: 600; cursor: pointer;
+      background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border);
+      color: #e2e8f0; border-radius: 10px; padding: 7.5px 12px;
+      font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap;
+      transition: border-color 0.15s, background 0.15s;
     }
-    .lang-btn:hover { border-color: var(--border-glow); }
+    .lang-btn:hover { border-color: var(--border-glow); background: rgba(255, 255, 255, 0.1); }
 
     /* Buttons */
     .btn {
@@ -190,14 +192,14 @@
     .btn-glass:hover { border-color: var(--border-glow); }
     .btn-gold { background: linear-gradient(135deg, #d97706, #f5c96b); color: #070b17; font-weight: 800; }
     .btn-home-brand {
-      background: rgba(245, 201, 107, 0.12);
-      border-color: rgba(245, 201, 107, 0.42);
-      color: var(--gold);
-      backdrop-filter: blur(12px);
+      background: rgba(245, 158, 11, 0.13);
+      border-color: rgba(245, 158, 11, 0.42);
+      color: #fbbf24;
     }
     .btn-home-brand:hover {
-      background: rgba(245, 201, 107, 0.22);
-      border-color: var(--gold);
+      background: rgba(245, 158, 11, 0.24);
+      border-color: rgba(251, 191, 36, 0.78);
+      color: #fde68a;
     }
     .btn-sm { padding: 8px 16px; font-size: 13px; }
 
@@ -470,9 +472,10 @@
     .lightbox.open { display: grid; }
     .lightbox img { max-width: 94vw; max-height: 88vh; border-radius: 18px; border: 1px solid var(--border-glow); }
 
-    @media (max-width: 920px) {
+    @media (max-width: 1060px) {
       .nav-links { display: none; }
-      .btn-home-brand span { display: none; }
+    }
+    @media (max-width: 920px) {
       .stats-strip { grid-template-columns: repeat(2, 1fr); }
       .grid-3, .roadmap-grid, .showcase-grid, .demo-body { grid-template-columns: 1fr; }
       .demo-list { grid-template-columns: 1fr; }
@@ -480,6 +483,7 @@
       .web-broom-img { width: 68px; height: 68px; }
     }
     @media (max-width: 520px) {
+      .btn-home-brand span { display: none; }
       .hero { padding-top: 44px; }
       .stats-strip { grid-template-columns: 1fr; }
     }
