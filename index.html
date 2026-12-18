@@ -447,8 +447,9 @@
     .web-broom-widget {
       position: fixed; right: 20px; bottom: 20px; z-index: 95;
       display: flex; flex-direction: column; align-items: center; gap: 4px;
-      transition: transform 0.2s ease, opacity 0.2s ease;
+      transition: transform 0.2s ease, opacity 0.2s ease, bottom 0.2s ease;
     }
+    body.has-back-top .web-broom-widget { bottom: 74px; }
     .web-broom-widget.hidden { opacity: 0; pointer-events: none; transform: translateY(20px); }
     .web-broom-img {
       width: 86px; height: 86px; object-fit: contain; cursor: pointer;
@@ -462,6 +463,19 @@
       display: flex; align-items: center; gap: 6px; box-shadow: 0 6px 20px rgba(0,0,0,0.5);
     }
     .web-broom-close { background: none; border: none; color: var(--muted); cursor: pointer; font-size: 11px; }
+
+    /* Back to Top */
+    .back-top {
+      position: fixed; right: 20px; bottom: 20px; z-index: 96;
+      width: 42px; height: 42px; border-radius: 12px;
+      background: rgba(15, 23, 42, 0.88); color: #e2e8f0;
+      border: 1px solid rgba(148, 163, 184, 0.26); cursor: pointer;
+      display: flex; align-items: center; justify-content: center; font-size: 18px;
+      opacity: 0; pointer-events: none; transform: translateY(10px);
+      transition: opacity 0.2s ease, transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+    .back-top.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
+    .back-top:hover { background: #2563eb; color: #fff; border-color: #60a5fa; }
 
     /* Scroll reveal */
     .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.55s ease, transform 0.55s ease; }
@@ -491,7 +505,9 @@
       .grid-3, .roadmap-grid, .showcase-grid, .demo-body { grid-template-columns: 1fr; }
       .demo-list { grid-template-columns: 1fr; }
       .web-broom-widget { right: 12px; bottom: 12px; }
+      body.has-back-top .web-broom-widget { bottom: 64px; }
       .web-broom-img { width: 68px; height: 68px; }
+      .back-top { right: 12px; bottom: 12px; }
     }
     @media (max-width: 680px) {
       .container { padding: 0 14px; }
@@ -919,6 +935,8 @@
     <img id="lightboxImg" src="" alt="SweepNeo Preview" />
   </div>
 
+  <button class="back-top" id="backTop" type="button" aria-label="Back to top" title="Lên đầu trang">↑</button>
+
   <script>
     // 1. Subtle cosmic starfield canvas
     (function initStars() {
@@ -955,12 +973,17 @@
       draw();
     })();
 
-    // 2. Reading progress bar & scroll reveal
+    // 2. Reading progress bar, back-to-top & scroll reveal
+    const backTop = document.getElementById("backTop");
     window.addEventListener("scroll", () => {
-      const st = document.documentElement.scrollTop;
+      const st = window.scrollY || document.documentElement.scrollTop;
       const sh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
       document.getElementById("progressBar").style.width = sh > 0 ? `${(st / sh) * 100}%` : "0%";
+      const showBackTop = st > 560;
+      backTop.classList.toggle("show", showBackTop);
+      document.body.classList.toggle("has-back-top", showBackTop);
     }, { passive: true });
+    backTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add("visible"); });
@@ -977,6 +1000,7 @@
       document.querySelectorAll("[data-vi]").forEach((el) => {
         el.innerHTML = el.getAttribute("data-" + lang);
       });
+      backTop.title = lang === "vi" ? "Lên đầu trang" : "Back to top";
     });
 
     // 4. Interactive Live Demo Simulator
