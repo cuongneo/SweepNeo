@@ -1,7 +1,7 @@
 # SweepNeo — Dọn dẹp máy tính an toàn cho Windows & macOS
 
 <p align="center">
-  <img src="logo.jpg" alt="SweepNeo Logo" width="128" style="border-radius:24px" />
+  <img src="images/icon_app.png" alt="SweepNeo Logo" width="128" />
 </p>
 
 **SweepNeo** là công cụ dọn dẹp ổ đĩa và bộ nhớ đệm an toàn, tối giản, không quảng cáo và không chạy ngầm cho **Windows & macOS** — phát triển bởi **NeoC** ([cuongthethoi.com](https://www.cuongthethoi.com)).
