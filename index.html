@@ -432,16 +432,31 @@
     }
     .sha-code { font-family: Consolas, monospace; font-size: 12px; color: var(--cyan); word-break: break-all; }
 
+    /* Ecosystem & Support */
+    .eco-card {
+      background: var(--glass); backdrop-filter: blur(16px);
+      border: 1px solid var(--border); border-radius: 18px;
+      padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .eco-card:hover { border-color: var(--border-glow); transform: translateY(-2px); }
+    .eco-card.active { border-color: rgba(56, 189, 248, 0.5); background: rgba(56, 189, 248, 0.08); }
+    .eco-tag { font-size: 11px; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 0.4px; }
+    .eco-card h3 { font-size: 18px; font-weight: 800; margin: 6px 0; }
+    .eco-card p { font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+
     /* Support & Final CTA */
     .support-box {
-      background: linear-gradient(145deg, rgba(245, 201, 107, 0.11), var(--glass-strong));
-      border: 1px solid rgba(245, 201, 107, 0.36);
-      border-radius: 26px; padding: 44px 30px; text-align: center;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      margin-top: 26px;
+      background: linear-gradient(135deg, rgba(245, 201, 107, 0.1), rgba(56, 189, 248, 0.08));
+      border: 1px solid rgba(245, 201, 107, 0.32);
+      border-radius: 20px; padding: 24px 28px;
+      display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.38);
     }
-    .support-box h2 { font-size: 30px; font-weight: 800; margin-bottom: 10px; }
-    .support-box p { color: var(--muted); max-width: 620px; margin: 0 auto 24px; }
-    .support-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .support-box h3 { font-size: 18px; font-weight: 800; margin-bottom: 4px; }
+    .support-box p { font-size: 14px; color: var(--muted); max-width: 600px; }
+    .support-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 
     /* Floating Interactive Broom Corner Preview (Đặc sản SweepNeo) */
     .web-broom-widget {
@@ -888,19 +903,49 @@
         </div>
       </section>
 
-      <!-- SUPPORT & FINAL CTA -->
-      <section id="support" class="reveal">
+      <!-- ECOSYSTEM & SUPPORT -->
+      <section id="support" class="reveal" style="padding-top:20px;">
         <div class="container">
+          <div class="sec-head" style="margin-bottom:28px;">
+            <h2 data-vi="Hệ sinh thái phần mềm NeoC" data-en="NeoC Software Ecosystem">Hệ sinh thái phần mềm NeoC</h2>
+            <p data-vi="Các công cụ thực chiến, gọn nhẹ, miễn phí &amp; 0 quảng cáo phục vụ công việc hằng ngày." data-en="Lightweight, practical, ad-free tools built for daily productivity.">Các công cụ thực chiến, gọn nhẹ, miễn phí &amp; 0 quảng cáo phục vụ công việc hằng ngày.</p>
+          </div>
+          <div class="grid-3">
+            <div class="eco-card active">
+              <div>
+                <div class="eco-tag" style="color:var(--cyan);">Windows &amp; macOS · v1.1.0</div>
+                <h3>🧹 SweepNeo</h3>
+                <p data-vi="Dọn rác máy tính an toàn tuyệt đối, mặc định đẩy vào Thùng rác, kèm Chổi Nổi trong suốt 100%." data-en="Safe, ad-free disk cleaner that moves junk to Trash by default, with a transparent Floating Broom widget.">Dọn rác máy tính an toàn tuyệt đối, mặc định đẩy vào Thùng rác, kèm Chổi Nổi trong suốt 100%.</p>
+              </div>
+              <a href="#download" class="btn btn-primary" style="width:100%;" data-vi="⬇️ Tải SweepNeo ngay" data-en="⬇️ Download SweepNeo">⬇️ Tải SweepNeo ngay</a>
+            </div>
+            <div class="eco-card">
+              <div>
+                <div class="eco-tag">Windows · macOS · iPhone · v2.0.0</div>
+                <h3>✅ TickNeo</h3>
+                <p data-vi="Nhắc việc cho trợ lý AI (TickAI) &amp; Quản lý việc hằng ngày (TickDaily) đồng bộ 2 chiều Windows / macOS / iPhone." data-en="AI task bridge (TickAI) &amp; daily task manager synced across Windows, macOS &amp; iPhone.">Nhắc việc cho trợ lý AI (TickAI) &amp; Quản lý việc hằng ngày (TickDaily) đồng bộ 2 chiều Windows / macOS / iPhone.</p>
+              </div>
+              <a href="https://tickneo.cuongthethoi.com" target="_blank" rel="noopener" class="btn btn-glass" style="width:100%;" data-vi="Khám phá TickNeo →" data-en="Explore TickNeo →">Khám phá TickNeo →</a>
+            </div>
+            <div class="eco-card">
+              <div>
+                <div class="eco-tag">Windows &amp; macOS</div>
+                <h3>☁️ KeepDriveNeo</h3>
+                <p data-vi="Quản lý &amp; chuyển dữ liệu Google Drive / Đa Cloud cục bộ trên lõi Rclone, chống mất điện, 0 tốn mạng." data-en="Crash-safe Google Drive &amp; Multi-Cloud desktop manager built on rclone with zero-bandwidth Server-Side Copy.">Quản lý &amp; chuyển dữ liệu Google Drive / Đa Cloud cục bộ trên lõi Rclone, chống mất điện, 0 tốn mạng.</p>
+              </div>
+              <a href="https://keepdriveneo.cuongthethoi.com" target="_blank" rel="noopener" class="btn btn-glass" style="width:100%;" data-vi="Khám phá KeepDriveNeo →" data-en="Explore KeepDriveNeo →">Khám phá KeepDriveNeo →</a>
+            </div>
+          </div>
+
           <div class="support-box">
-            <h2 data-vi="☕ Ủng hộ dự án SweepNeo" data-en="☕ Support SweepNeo">☕ Ủng hộ dự án SweepNeo</h2>
-            <p data-vi="SweepNeo được phát triển bởi NeoC và chia sẻ miễn phí cho cộng đồng — không quảng cáo, không theo dõi. Nếu phần mềm giúp máy tính của bạn gọn nhẹ hơn, mời tác giả một ly cà phê để duy trì các bản cập nhật Windows &amp; macOS nhé!" data-en="SweepNeo is built by NeoC and shared free for the community — zero ads, zero tracking. If it freed up your drive, buy the author a coffee to support upcoming Windows &amp; macOS updates!">
-              SweepNeo được phát triển bởi NeoC và chia sẻ miễn phí cho cộng đồng — không quảng cáo, không theo dõi. Nếu phần mềm giúp máy tính của bạn gọn nhẹ hơn, mời tác giả một ly cà phê để duy trì các bản cập nhật Windows &amp; macOS nhé!
-            </p>
+            <div>
+              <h3 data-vi="☕ Ủng hộ tác giả (NeoC)" data-en="☕ Support the Creator (NeoC)">☕ Ủng hộ tác giả (NeoC)</h3>
+              <p data-vi="Mọi phần mềm trong hệ sinh thái đều miễn phí &amp; 0 quảng cáo. Nếu thấy hữu ích, bạn có thể mời NeoC một ly cà phê nhé!" data-en="Every tool in the NeoC ecosystem is free and ad-free. If SweepNeo saves you time, consider buying NeoC a coffee!">Mọi phần mềm trong hệ sinh thái đều miễn phí &amp; 0 quảng cáo. Nếu thấy hữu ích, bạn có thể mời NeoC một ly cà phê nhé!</p>
+            </div>
             <div class="support-actions">
-              <a class="btn btn-gold" href="https://www.cuongthethoi.com/" target="_blank" rel="noopener">☕ Ủng hộ qua cuongthethoi.com (QR)</a>
-              <a class="btn btn-glass" href="https://buymeacoffee.com/cuongthethoi" target="_blank" rel="noopener">☕ Buy Me a Coffee</a>
-              <a class="btn btn-glass" href="https://paypal.me/cuongneo" target="_blank" rel="noopener">💙 PayPal</a>
-              <a class="btn btn-primary" href="#download" data-vi="⬇️ Tải SweepNeo ngay" data-en="⬇️ Download SweepNeo">⬇️ Tải SweepNeo ngay</a>
+              <a class="btn btn-gold" href="https://bio.cuongthethoi.com" target="_blank" rel="noopener" data-vi="☕ QR Ủng hộ (Bio NeoC)" data-en="☕ Donate QR (Bio NeoC)">☕ QR Ủng hộ (Bio NeoC)</a>
+              <a class="btn btn-glass" href="https://buymeacoffee.com/cuongthethoi" target="_blank" rel="noopener">Buy Me a Coffee</a>
+              <a class="btn btn-glass" href="https://paypal.me/cuongneo" target="_blank" rel="noopener">PayPal</a>
             </div>
           </div>
         </div>
@@ -911,11 +956,12 @@
       <div class="container">
         <div class="footer-links">
           <a href="https://www.cuongthethoi.com" target="_blank" rel="noopener">🌐 cuongthethoi.com</a>
+          <a href="https://bio.cuongthethoi.com" target="_blank" rel="noopener">🔗 Bio NeoC</a>
           <a href="https://www.cuongthethoi.com/2026/12/sweepneo-phan-mem-don-rac-windows-toan.html" target="_blank" rel="noopener" data-vi="📰 Bài viết giới thiệu" data-en="📰 Blog Post">📰 Bài viết giới thiệu</a>
+          <a href="https://tickneo.cuongthethoi.com" target="_blank" rel="noopener">✅ TickNeo</a>
+          <a href="https://keepdriveneo.cuongthethoi.com" target="_blank" rel="noopener">☁️ KeepDriveNeo</a>
           <a href="https://github.com/cuongneo/SweepNeo" target="_blank" rel="noopener">⬇️ GitHub</a>
           <a href="https://github.com/cuongneo/SweepNeo/issues" target="_blank" rel="noopener" data-vi="💬 Góp ý &amp; Báo lỗi" data-en="💬 Feedback &amp; Issues">💬 Góp ý &amp; Báo lỗi</a>
-          <a href="https://keepdriveneo.cuongthethoi.com" target="_blank" rel="noopener">☁️ KeepDriveNeo</a>
-          <a href="https://tickneo.cuongthethoi.com" target="_blank" rel="noopener">✅ TickNeo</a>
         </div>
         <p><strong>SweepNeo</strong> · Phát triển bởi <strong>NeoC</strong> · © 2026 cuongthethoi.com</p>
       </div>

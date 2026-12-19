@@ -41,8 +41,17 @@ Vì SweepNeo là phần mềm độc lập miễn phí chưa mua chứng chỉ A
 
 ---
 
+## Hệ sinh thái phần mềm NeoC
+
+- 🧹 **[SweepNeo](https://sweepneo.cuongthethoi.com)** — Dọn dẹp rác máy tính an toàn cho Windows & macOS, mặc định chuyển vào Thùng rác.
+- ✅ **[TickNeo](https://tickneo.cuongthethoi.com)** — Nhắc việc AI (`TickAI`) & Quản lý việc hằng ngày (`TickDaily`) cho Windows / iPhone / macOS.
+- ☁️ **[KeepDriveNeo](https://keepdriveneo.cuongthethoi.com)** — Quản lý & chuyển dữ liệu Google Drive / Đa Cloud cục bộ, chống mất điện.
+- 🔗 **[Bio & Hệ thống kênh NeoC](https://bio.cuongthethoi.com)** · 🌐 **[cuongthethoi.com](https://www.cuongthethoi.com)**
+
+---
+
 ## ☕ Ủng hộ tác giả (NeoC)
 Nếu **SweepNeo** giúp máy tính của bạn nhẹ hơn và gọn hơn:
-- ☕ Ủng hộ qua QR: [cuongthethoi.com](https://www.cuongthethoi.com/)
+- ☕ Ủng hộ qua QR: [bio.cuongthethoi.com](https://bio.cuongthethoi.com/)
 - ☕ [Buy Me a Coffee](https://buymeacoffee.com/cuongthethoi)
 - 💙 [PayPal](https://paypal.me/cuongneo)
