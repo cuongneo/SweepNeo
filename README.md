@@ -52,6 +52,6 @@ Vì SweepNeo là phần mềm độc lập miễn phí chưa mua chứng chỉ A
 
 ## ☕ Ủng hộ tác giả (NeoC)
 Nếu **SweepNeo** giúp máy tính của bạn nhẹ hơn và gọn hơn:
-- ☕ Ủng hộ qua QR: [bio.cuongthethoi.com](https://bio.cuongthethoi.com/)
+- ☕ Ủng hộ qua QR: [bio.cuongthethoi.com/#sec-contact](https://bio.cuongthethoi.com/#sec-contact)
 - ☕ [Buy Me a Coffee](https://buymeacoffee.com/cuongthethoi)
 - 💙 [PayPal](https://paypal.me/cuongneo)
