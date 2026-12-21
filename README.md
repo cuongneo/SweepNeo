@@ -7,19 +7,20 @@
 **SweepNeo** là công cụ dọn dẹp ổ đĩa và bộ nhớ đệm an toàn, tối giản, không quảng cáo và không chạy ngầm cho **Windows & macOS** — phát triển bởi **NeoC** ([cuongthethoi.com](https://www.cuongthethoi.com)).
 
 - 🌐 **Trang chủ chính thức:** [https://sweepneo.cuongthethoi.com](https://sweepneo.cuongthethoi.com)
-- 🪟 **Tải Windows Setup (`v1.1.0` · 47,39 MB):** [SweepNeo_Setup_v1.1.0.exe](https://github.com/cuongneo/SweepNeo/releases/latest/download/SweepNeo_Setup_v1.1.0.exe)
-- 🍏 **Tải macOS Apple Silicon (`v1.1.0` · 28,29 MB):** [SweepNeo_v1.1.0_macOS_AppleSilicon.dmg](https://github.com/cuongneo/SweepNeo/releases/latest/download/SweepNeo_v1.1.0_macOS_AppleSilicon.dmg)
-- 🍏 **Tải macOS Intel (`v1.1.0` · 30,24 MB):** [SweepNeo_v1.1.0_macOS_Intel.dmg](https://github.com/cuongneo/SweepNeo/releases/latest/download/SweepNeo_v1.1.0_macOS_Intel.dmg)
+- 🪟 **Tải Windows Setup (`v1.2.0` · 47,42 MB):** [SweepNeo_Setup_v1.2.0.exe](https://github.com/cuongneo/SweepNeo/releases/latest/download/SweepNeo_Setup_v1.2.0.exe)
+- 🍏 **Tải macOS Apple Silicon (`v1.2.0` · 28,67 MB):** [SweepNeo_v1.2.0_macOS_AppleSilicon.dmg](https://github.com/cuongneo/SweepNeo/releases/latest/download/SweepNeo_v1.2.0_macOS_AppleSilicon.dmg)
+- 🍏 **Tải macOS Intel (`v1.2.0` · 30,28 MB):** [SweepNeo_v1.2.0_macOS_Intel.dmg](https://github.com/cuongneo/SweepNeo/releases/latest/download/SweepNeo_v1.2.0_macOS_Intel.dmg)
 
 ---
 
-## Điểm nổi bật (`v1.1.0`)
-- **🏠 Quét nhanh 1 chạm & Thùng rác trực tiếp:** Xem tổng quan dung lượng từng ổ đĩa, dung lượng Thùng rác theo thời gian thực ngay thanh bên, có nút **Dọn Thùng rác** 1 chạm đa ổ đĩa.
-- **🧹 Chế độ Chổi Nổi trong suốt 100% có hiệu ứng lắc quét (Windows & macOS):** Thu gọn ứng dụng thành biểu tượng cây chổi vector sắc nét lơ lửng trên Desktop (sạch viền trên cả nền trắng & tối), tự động lắc quét kèm tia sáng khi quét/dọn.
-- **🤖 Dọn rác AI thế hệ mới:** Hỗ trợ dọn mô hình AI ẩn của trình duyệt (`OptGuideOnDeviceModel` / Gemini Nano) và bộ nhớ đệm AI cục bộ (Hugging Face, PyTorch, Whisper, `uv`).
-- **🛡️ An toàn kép (Allowlist-only) & Bảo vệ trình duyệt đang mở:** Mặc định chuyển vào Thùng rác (Recycle Bin / macOS Trash) để hoàn tác 100%, kiểm tra an toàn kép trước khi xóa, tự phát hiện và bỏ qua trình duyệt đang mở, tuyệt đối không đụng mật khẩu, cookie, tài liệu hay iCloud/CloudKit.
-- **📊 Soi file lớn lâu chưa dùng:** Lọc file nặng theo thời gian chưa chỉnh sửa (`> 6 tháng` / `> 1 năm`) để dọn nhanh file bỏ quên.
-- **🚀 Quản lý khởi động thông minh:** Bật/tắt (có sao lưu), **Thêm ứng dụng**, **Xóa mục khởi động**, và tự động gắn nhãn cảnh báo **ứng dụng mồ côi (`⚠️ App đã gỡ`)**.
+## Điểm nổi bật (`v1.2.0`)
+- **⚡ Lõi dọn Thùng rác siêu tốc 2 tầng & Chống treo 100%:** Tách máy chủ backend sang tiến trình độc lập loại bỏ hoàn toàn tình trạng `(Not Responding)`, kết hợp tối ưu đẩy Thùng rác theo lô 500 file & đổi tên thư mục cache tức thì (dọn hàng nghìn file chỉ trong chưa tới 1 giây).
+- **⬡ Gỡ ứng dụng tận gốc an toàn:** Liệt kê ứng dụng cài đặt trên Windows & macOS, quét sạch các thư mục dữ liệu thừa còn sót trong `AppData` / `~/Library` và chuyển an toàn vào Thùng rác.
+- **🌳 Soi cây thư mục & File lớn:** Phân tích tỷ lệ dung lượng từng thư mục con trực quan (bấm vào để soi sâu hơn), kèm bộ lọc file lớn lâu chưa dùng (`> 6 tháng` / `> 1 năm`).
+- **📦 Dọn bộ cài thừa & Rác dự án Dev:** Quét bộ cài đặt cũ (`.exe`, `.msi`, `.dmg`, `.pkg`, `.iso`) trong `Downloads`/`Desktop` và thư mục rác lập trình (`node_modules`, `.venv`, `build`, `dist`, `target`, `__pycache__`).
+- **♥ Sức khỏe máy trực tiếp & Tối ưu nhanh:** Theo dõi CPU, RAM, pin, lưu lượng mạng, top ứng dụng dùng nhiều RAM (bảo vệ tuyệt đối tiến trình hệ thống) và tối ưu xả DNS / làm mới biểu tượng không cần quyền Admin.
+- **📜 Nhật ký dọn dẹp & Chổi Nổi lắc quét 100% trong suốt:** Lưu lịch sử tổng dung lượng đã giải phóng ngay trên máy; thu gọn thành Chổi Nổi lắc quét động siêu gọn trên cả Windows & macOS.
+- **🛡️ An toàn kép (Allowlist-only) & Bảo vệ trình duyệt đang mở:** Mặc định chuyển vào Thùng rác (Recycle Bin / macOS Trash) để hoàn tác 100%, tuyệt đối không đụng mật khẩu, cookie, tài liệu hay iCloud/CloudKit.
 
 ---
 
@@ -34,10 +35,10 @@ Vì SweepNeo là phần mềm độc lập miễn phí chưa mua chứng chỉ A
 
 ---
 
-## Mã kiểm tra SHA-256 (`v1.1.0`)
-- `SweepNeo_Setup_v1.1.0.exe`: `7E02A4C4858B9AB0A721DBA4F8FE28E2BC1CDCA91A8B1E16E1C61A1963435A99`
-- `SweepNeo_v1.1.0_macOS_AppleSilicon.dmg`: `78BCC90F033F58BC8444EED52C0F23B451F48A1DB383679B9E496FB4567DD3FC`
-- `SweepNeo_v1.1.0_macOS_Intel.dmg`: `3CE58D6E4E1BF0AEF680F364511F896C79AEFCF8F7F139C8CE760452E506460B`
+## Mã kiểm tra SHA-256 (`v1.2.0`)
+- `SweepNeo_Setup_v1.2.0.exe`: `52966FB8E7F3962FC072C5B32685B2035F455FACEE69C65263C98555AA29E36B`
+- `SweepNeo_v1.2.0_macOS_AppleSilicon.dmg`: `7371CD07ABD001C3E7EEBF2C16480296AB103B3E2583784421A24AADCDA2EE7E`
+- `SweepNeo_v1.2.0_macOS_Intel.dmg`: `11238DDBC92CBEA94F967963B36357818EAC5BABC7B3FF5233D6013C52AF9FE8`
 
 ---
 
