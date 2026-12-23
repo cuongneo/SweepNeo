@@ -13,7 +13,7 @@
     <a href="https://github.com/cuongneo/SweepNeo/releases">
       <img src="https://img.shields.io/github/downloads/cuongneo/SweepNeo/total?label=Downloads&color=16a34a&style=for-the-badge" alt="Total Downloads" />
     </a>
-    <a href="https://github.com/cuongneo/SweepNeo/releases/download/v1.2.1/SweepNeo_Setup_v1.2.1.exe">
+    <a href="https://github.com/cuongneo/SweepNeo/releases/download/v1.2.2/SweepNeo_Setup_v1.2.2.exe">
       <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0ea5e9?style=for-the-badge&logo=windows" alt="Download Windows 10/11" />
     </a>
     <a href="https://sweepneo.cuongthethoi.com/#download">
@@ -32,15 +32,15 @@
 
   <h3>
     <a href="https://github.com/cuongneo/SweepNeo/releases/latest">
-      ⬇️ TẢI XUỐNG / DOWNLOAD SWEEPNEO v1.2.1 (WINDOWS &amp; MACOS)
+      ⬇️ TẢI XUỐNG / DOWNLOAD SWEEPNEO v1.2.2 (WINDOWS &amp; MACOS)
     </a>
   </h3>
   <p>
-    <a href="https://github.com/cuongneo/SweepNeo/releases/download/v1.2.1/SweepNeo_Setup_v1.2.1.exe"><strong>💻 Windows 10/11 (.exe · 47.43 MB)</strong></a>
+    <a href="https://github.com/cuongneo/SweepNeo/releases/download/v1.2.2/SweepNeo_Setup_v1.2.2.exe"><strong>💻 Windows 10/11 (.exe · 51.13 MB)</strong></a>
     &nbsp;•&nbsp;
-    <a href="https://github.com/cuongneo/SweepNeo/releases/download/v1.2.1/SweepNeo_v1.2.1_macOS_AppleSilicon.dmg"><strong>🍎 macOS Apple Silicon M1–M4 (.dmg · 28.68 MB)</strong></a>
+    <a href="https://github.com/cuongneo/SweepNeo/releases/download/v1.2.2/SweepNeo_v1.2.2_macOS_AppleSilicon.dmg"><strong>🍎 macOS Apple Silicon M1–M4 (.dmg · 28.68 MB)</strong></a>
     &nbsp;•&nbsp;
-    <a href="https://github.com/cuongneo/SweepNeo/releases/download/v1.2.1/SweepNeo_v1.2.1_macOS_Intel.dmg"><strong>🍎 macOS Intel (.dmg · 30.28 MB)</strong></a>
+    <a href="https://github.com/cuongneo/SweepNeo/releases/download/v1.2.2/SweepNeo_v1.2.2_macOS_Intel.dmg"><strong>🍎 macOS Intel (.dmg · 30.28 MB)</strong></a>
   </p>
   <p><sub>Miễn phí (Free) • 0 quảng cáo (Zero Ads) • 0 tiến trình chạy ngầm • Trang chủ chính thức: <a href="https://sweepneo.cuongthethoi.com">sweepneo.cuongthethoi.com</a></sub></p>
 
@@ -62,7 +62,7 @@
 
 Nhiều phần mềm dọn rác hiện nay nhồi nhét quảng cáo, ép cài trình chạy ngầm nặng máy, hoặc xóa thẳng vĩnh viễn khiến người dùng dễ mất dữ liệu quan trọng. **SweepNeo** được thiết kế tối giản, đẹp mắt và **an toàn tuyệt đối** cho cả **Windows & macOS**:
 
-| Tính năng nổi bật (`v1.2.1`) | Chi tiết |
+| Tính năng nổi bật (`v1.2.2`) | Chi tiết |
 | :--- | :--- |
 | **🛡️ An toàn kép (Allowlist-Only) &amp; Chuyển vào Thùng rác** | Chỉ quét đúng các thư mục bộ nhớ đệm an toàn đã được kiểm chứng. **100% rác được chuyển vào Thùng rác (Recycle Bin / macOS Trash)** để hoàn tác bất kỳ lúc nào — tuyệt đối không đụng mật khẩu, cookie, tài liệu cá nhân hay iCloud/CloudKit. |
 | **⚡ Lõi dọn Thùng rác siêu tốc 2 tầng &amp; Chống treo 100%** | Máy chủ backend chạy tiến trình độc lập giúp giao diện mượt mà không bao giờ bị `(Not Responding)`. Tối ưu đổi tên thư mục cache &amp; đẩy Thùng rác theo lô 500 file — dọn hàng chục nghìn file rác chỉ trong vài giây. |
@@ -75,7 +75,7 @@ Nhiều phần mềm dọn rác hiện nay nhồi nhét quảng cáo, ép cài t
 
 ### So sánh nhanh SweepNeo vs CCleaner, CleanMyMac &amp; Mole
 
-| Tiêu chí | ✨ SweepNeo v1.2.1 (Free) | CCleaner (Free) | CleanMyMac | Mole (CLI) |
+| Tiêu chí | ✨ SweepNeo v1.2.2 (Free) | CCleaner (Free) | CleanMyMac | Mole (CLI) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Nền tảng hỗ trợ** | **✓ Windows 10/11 &amp; macOS (Silicon/Intel)** | Windows &amp; macOS | Chỉ macOS | Chỉ macOS |
 | **Chi phí &amp; Quảng cáo** | **✓ Miễn phí 100%, 0 quảng cáo, 0 chạy ngầm** | Nhiều quảng cáo, chạy ngầm | Trả phí cao (~$40–$90) | Miễn phí |
@@ -86,11 +86,11 @@ Nhiều phần mềm dọn rác hiện nay nhồi nhét quảng cáo, ép cài t
 ### Hướng dẫn cài đặt nhanh (Windows &amp; macOS)
 
 - **💻 Trên Windows 10 / 11 (64-bit):**
-  1. Tải **[SweepNeo_Setup_v1.2.1.exe](https://github.com/cuongneo/SweepNeo/releases/download/v1.2.1/SweepNeo_Setup_v1.2.1.exe)** và mở cài đặt.
+  1. Tải **[SweepNeo_Setup_v1.2.2.exe](https://github.com/cuongneo/SweepNeo/releases/download/v1.2.2/SweepNeo_Setup_v1.2.2.exe)** và mở cài đặt.
   2. Nếu Windows SmartScreen hiện bảng xanh *"Windows protected your PC"* (do phần mềm cá nhân miễn phí chưa mua chứng chỉ EV), bấm **More info** → **Run anyway** (có thể kiểm tra mã SHA-256 bên dưới).
 
 - **🍎 Trên macOS (Apple Silicon M1–M4 &amp; Intel):**
-  1. Tải đúng bản `.dmg` cho máy Mac của bạn ([Apple Silicon](https://github.com/cuongneo/SweepNeo/releases/download/v1.2.1/SweepNeo_v1.2.1_macOS_AppleSilicon.dmg) hoặc [Intel](https://github.com/cuongneo/SweepNeo/releases/download/v1.2.1/SweepNeo_v1.2.1_macOS_Intel.dmg)), mở file và kéo **SweepNeo.app** vào **Applications**.
+  1. Tải đúng bản `.dmg` cho máy Mac của bạn ([Apple Silicon](https://github.com/cuongneo/SweepNeo/releases/download/v1.2.2/SweepNeo_v1.2.2_macOS_AppleSilicon.dmg) hoặc [Intel](https://github.com/cuongneo/SweepNeo/releases/download/v1.2.2/SweepNeo_v1.2.2_macOS_Intel.dmg)), mở file và kéo **SweepNeo.app** vào **Applications**.
   2. Lần đầu mở (do phần mềm miễn phí chưa mua chứng chỉ Apple Developer $99/năm), vào **System Settings → Privacy &amp; Security → Open Anyway**, hoặc chạy 1 dòng lệnh trong Terminal:
      ```bash
      xattr -dr com.apple.quarantine /Applications/SweepNeo.app
@@ -113,7 +113,7 @@ Tired of bloated cleaners packed with ads, background nagware, or risky permanen
 - **🌐 100% Offline &amp; Bilingual (`VI | EN`):** Local cleanup history with zero telemetry. Switch between **Vietnamese** and **English** or **Dark / Light** themes in 1 click.
 
 ### Quick Install (Windows &amp; macOS)
-- **💻 Windows 10 / 11 (64-bit):** Download `SweepNeo_Setup_v1.2.1.exe` from **[Latest Release](https://github.com/cuongneo/SweepNeo/releases/latest)**. If Windows SmartScreen appears, click **More info → Run anyway**.
+- **💻 Windows 10 / 11 (64-bit):** Download `SweepNeo_Setup_v1.2.2.exe` from **[Latest Release](https://github.com/cuongneo/SweepNeo/releases/latest)**. If Windows SmartScreen appears, click **More info → Run anyway**.
 - **🍎 macOS (Apple Silicon &amp; Intel):** Download the matching `.dmg`, drag **SweepNeo.app** into **Applications**, run `xattr -dr com.apple.quarantine /Applications/SweepNeo.app` once in Terminal, and grant **Full Disk Access** in System Settings.
 - **🌐 Switch to English:** Click **`🇻🇳 VI`** in the top-right corner to switch the entire interface to **`🇬🇧 EN`** instantly.
 
@@ -129,13 +129,13 @@ Tired of bloated cleaners packed with ads, background nagware, or risky permanen
 
 ---
 
-## Mã kiểm tra SHA-256 • Checksums (`v1.2.1`)
+## Mã kiểm tra SHA-256 • Checksums (`v1.2.2`)
 
 | File phát hành | Dung lượng | SHA-256 |
 | :--- | :---: | :--- |
-| `SweepNeo_Setup_v1.2.1.exe` | `47.43 MB` | `54396E1798C15CB302EF32DEA490F65F8FF6EBA5E6FEC1BC05910AD1D931C9C1` |
-| `SweepNeo_v1.2.1_macOS_AppleSilicon.dmg` | `28.68 MB` | `096EA6E0213A57CA35E355AA130C5CDC77080D6084BA13B0C2ED0C552A7C7F00` |
-| `SweepNeo_v1.2.1_macOS_Intel.dmg` | `30.28 MB` | `973920821E4285DFF0FA0132696067F2C055B36168A01281A6B221161AC77077` |
+| `SweepNeo_Setup_v1.2.2.exe` | `51.13 MB` | `E87E694CD531D276161BE3A41CE09F105E932ECFB7E3BB72F5C9D7B7852EBBB1` |
+| `SweepNeo_v1.2.2_macOS_AppleSilicon.dmg` | `28.68 MB` | `B5C354ABFC5500F67E5F7E197FAD261816CA57021E6C128E36AB09A9C9B1E99B` |
+| `SweepNeo_v1.2.2_macOS_Intel.dmg` | `30.28 MB` | `4FB1409BA5068EF63D15B7661B06934E0CBD714A854C8BB9B08528719E5B5306` |
 
 ---
 

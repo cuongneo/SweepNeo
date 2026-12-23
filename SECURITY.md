@@ -14,9 +14,9 @@ SweepNeo được xây dựng với nguyên tắc **an toàn tuyệt đối cho 
    - Không bao giờ chạm vào mật khẩu trình duyệt (`Login Data`), `Cookies`, `Bookmarks`, `History`, `Keychains`, `iCloud / CloudKit` hay tài liệu cá nhân (`Documents`, `Desktop`, `Pictures`...).
    - Mọi thao tác dọn rác mặc định chuyển vào **Recycle Bin (Windows)** / **Trash (macOS)** để người dùng khôi phục 100% bất cứ lúc nào.
 3. **Bảo mật tiến trình cục bộ (Localhost Hardening):**
-   - Giao tiếp giữa giao diện và lõi xử lý chỉ chạy trên địa chỉ nội bộ `127.0.0.1` với **Session Token ngẫu nhiên 256-bit** sinh mới mỗi phiên.
-   - Tích hợp lớp bảo vệ chống **DNS Rebinding**, **CSRF**, **Path Traversal** và **Zip Slip** trên trình cài đặt.
-   - Trình gỡ ứng dụng chỉ khởi chạy bộ gỡ chính chủ được xác thực trực tiếp từ hệ thống (Windows Registry / `/Applications`), không nhận lệnh thực thi tùy ý từ bên ngoài.
+   - Giao tiếp giữa giao diện và lõi xử lý chỉ chạy trên địa chỉ nội bộ `127.0.0.1` với **Session Token ngẫu nhiên 256-bit** (đóng mặc định *fail-closed*) kèm **mã khởi tạo dùng 1 lần (one-time bootstrap nonce)** chống lưu vết trên lịch sử trình duyệt.
+   - Tích hợp lớp bảo vệ chống **DNS Rebinding**, **CSRF** (`Origin` + `Sec-Fetch-Site`), **XSS** (CSP nghiêm ngặt `script-src 'self'`), **Path Traversal**, **Symlink**, và **Zip Slip** trên trình cài đặt.
+   - Trình gỡ ứng dụng chỉ khởi chạy bộ gỡ chính chủ được xác thực trực tiếp từ hệ thống (Windows Registry không qua `shell=True` / `/Applications`), đồng thời bảo vệ tuyệt đối cây thư mục hệ điều hành và thư mục dữ liệu cá nhân cốt lõi.
 4. **Kiểm tra toàn vẹn tệp cài đặt (SHA-256):**
    - Luôn tải SweepNeo từ kênh chính thức [GitHub Releases](https://github.com/cuongneo/SweepNeo/releases/latest) hoặc [sweepneo.cuongthethoi.com](https://sweepneo.cuongthethoi.com) và đối chiếu mã **SHA-256** công bố tại trang phát hành.
 
