@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính sách Quyền riêng tư &amp; Bảo mật — SweepNeo</title>
+  <link rel="icon" type="image/png" href="images/icon_app.png" />
+  <style>
+    :root { --bg:#14100d; --card:#1e1813; --border:rgba(212,168,95,0.22); --text:#f5efe6; --muted:#b8aa96; --gold:#d4a85f; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body {
+      font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+      background:radial-gradient(circle at 15% 0%,#2a2016 0%,#14100d 55%);
+      color:var(--text); line-height:1.7; padding:32px 16px 64px;
+    }
+    .wrap { max-width:880px; margin:0 auto; background:var(--card); border:1px solid var(--border); border-radius:18px; padding:32px; }
+    a { color:var(--gold); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .top { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:24px; padding-bottom:16px; border-bottom:1px solid var(--border); }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:18px; color:#fff; }
+    .brand img { width:34px; height:34px; border-radius:8px; }
+    h1 { font-size:26px; margin-bottom:8px; }
+    .meta { color:var(--muted); font-size:13.5px; margin-bottom:24px; }
+    h2 { font-size:18px; margin:22px 0 8px; color:var(--gold); }
+    p, li { color:#dfd5c7; font-size:14.5px; }
+    ul { padding-left:20px; margin:8px 0 12px; }
+    li { margin-bottom:6px; }
+    code { background:rgba(12,9,7,0.75); padding:2px 6px; border-radius:5px; font-size:13px; color:#f0cd8a; }
+    hr { border:none; border-top:1px solid var(--border); margin:30px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="https://sweepneo.cuongthethoi.com/">
+        <img src="images/icon_app.png" alt="SweepNeo" />
+        <span>SweepNeo</span>
+      </a>
+      <a href="https://sweepneo.cuongthethoi.com/">← Về trang chủ / Back to Homepage</a>
+    </div>
+
+    <h1>Chính sách Quyền riêng tư &amp; Bảo mật / Privacy &amp; Security Policy</h1>
+    <div class="meta">Cập nhật lần cuối / Last updated: 23/12/2026 · Tác giả / Author: <a href="https://www.cuongthethoi.com" target="_blank" rel="noopener">NeoC (cuongthethoi.com)</a> · <a href="https://github.com/cuongneo/SweepNeo/blob/main/LICENSE" target="_blank" rel="noopener">Giấy phép (Freeware License)</a></div>
+
+    <h2>🇻🇳 Tiếng Việt — Cam kết Quyền riêng tư &amp; Miễn trừ</h2>
+    <ul>
+      <li><strong>100% Ngoại tuyến &amp; Không thu thập dữ liệu (Zero Telemetry):</strong> SweepNeo chạy hoàn toàn trên máy tính của bạn (Windows/macOS). Không có tài khoản, không đăng nhập, không gửi tên file, cấu hình hay nhật ký dọn rác về bất kỳ máy chủ nào. Kết nối mạng duy nhất là kiểm tra bản cập nhật mới từ GitHub Releases API (có thể tắt bằng cách tạo file rỗng <code>no-update-check</code> trong thư mục dữ liệu ứng dụng).</li>
+      <li><strong>Danh sách an toàn (Allowlist-Only) &amp; Mặc định vào Thùng rác:</strong> Không chạm vào mật khẩu trình duyệt (<code>Login Data</code>), <code>Cookies</code>, <code>Bookmarks</code>, <code>History</code>, <code>Keychains</code>, <code>iCloud</code> hay thư mục tài liệu cá nhân (<code>Documents</code>, <code>Desktop</code>, <code>Pictures</code>...). Mọi thao tác dọn rác mặc định đưa vào <strong>Recycle Bin / Trash</strong> để khôi phục bất cứ lúc nào.</li>
+      <li><strong>Bảo mật tiến trình cục bộ:</strong> Giao tiếp nội bộ chỉ chạy trên <code>127.0.0.1</code> kèm <strong>Session Token 256-bit</strong>, xác thực chặt <code>Host</code>/<code>Origin</code>, chống DNS Rebinding, CSRF, XSS, Path Traversal, Symlink và Zip Slip.</li>
+      <li><strong>Điều khoản sử dụng &amp; Miễn trừ trách nhiệm:</strong> Phần mềm được cung cấp nguyên trạng (<code>"AS IS"</code>) theo <a href="https://github.com/cuongneo/SweepNeo/blob/main/LICENSE" target="_blank" rel="noopener">SweepNeo Freeware License</a>. Người dùng cần xem kỹ danh sách tệp trước khi xác nhận dọn dẹp hoặc xóa vĩnh viễn; tác giả không chịu trách nhiệm cho các tổn thất dữ liệu phát sinh ngoài ý muốn.</li>
+      <li><strong>Xác minh SHA-256 &amp; Báo cáo bảo mật:</strong> Luôn tải từ <a href="https://github.com/cuongneo/SweepNeo/releases/latest" target="_blank" rel="noopener">GitHub Releases</a> và kiểm tra mã SHA-256. Báo lỗi tại <a href="https://github.com/cuongneo/SweepNeo/issues" target="_blank" rel="noopener">github.com/cuongneo/SweepNeo/issues</a>.</li>
+    </ul>
+
+    <hr />
+
+    <h2>🇬🇧 English — Privacy, Security &amp; Disclaimer</h2>
+    <ul>
+      <li><strong>100% Offline &amp; Zero Telemetry:</strong> SweepNeo runs entirely locally on your Windows/macOS computer. No account, no tracking, and no file paths or cleanup logs ever leave your device. The only optional network request checks the latest release via GitHub Releases API (can be disabled by creating an empty <code>no-update-check</code> file in the app data directory).</li>
+      <li><strong>Allowlist-Only &amp; Reversible by Default:</strong> Strictly avoids browser passwords, cookies, bookmarks, history, Keychains, iCloud, and personal document folders. Cleanups move files to the system <strong>Recycle Bin / Trash</strong> by default.</li>
+      <li><strong>Localhost Hardening:</strong> Internal API binds exclusively to <code>127.0.0.1</code> with a per-session 256-bit random token, strict <code>Host</code>/<code>Origin</code> checks, and guards against DNS Rebinding, CSRF, XSS, Path Traversal, Symlinks, and Zip Slip.</li>
+      <li><strong>Disclaimer:</strong> Provided <code>"AS IS"</code> without warranty under the <a href="https://github.com/cuongneo/SweepNeo/blob/main/LICENSE" target="_blank" rel="noopener">SweepNeo Freeware License</a>. Please review selected items before confirming cleanup or permanent deletion; the author is not liable for unintended data loss.</li>
+      <li><strong>Security Reports:</strong> <a href="https://github.com/cuongneo/SweepNeo/issues" target="_blank" rel="noopener">github.com/cuongneo/SweepNeo/issues</a>.</li>
+    </ul>
+  </div>
+</body>
+</html>
