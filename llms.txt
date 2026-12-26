@@ -1,0 +1,44 @@
+# SweepNeo
+
+> Safe, minimalist, ad-free disk and cache cleaner for Windows 10/11 and macOS (Apple Silicon & Intel), developed by NeoC (cuongthethoi.com). Moves cleaned files to the Recycle Bin / Trash by default, runs 100% locally with zero telemetry, and ships a clean Inno Setup 6 Windows installer verified with 0 Windows Defender threats.
+
+## Current Release: v1.2.3 (2026-12-26)
+- Homepage: https://sweepneo.cuongthethoi.com/
+- GitHub Releases: https://github.com/cuongneo/SweepNeo/releases/tag/v1.2.3
+- Privacy & Security: https://sweepneo.cuongthethoi.com/privacy.html
+- License: Freeware (zero ads, zero account required, zero background bloat)
+
+## Official Downloads & SHA-256 Checksums
+- Windows 10/11 (64-bit, Inno Setup 6, 33.51 MB):
+  URL: https://github.com/cuongneo/SweepNeo/releases/download/v1.2.3/SweepNeo_Setup_v1.2.3.exe
+  SHA-256: 65A56D9D328B80C295BB61F4FF96CB98753C938A90F51B11C583073589E83366
+- macOS Apple Silicon M1-M4 (28.52 MB, ad-hoc codesigned):
+  URL: https://github.com/cuongneo/SweepNeo/releases/download/v1.2.3/SweepNeo_v1.2.3_macOS_AppleSilicon.dmg
+  SHA-256: CEE105A6CEF21E13140FE1D2F0F44C319E5357C2689A2051E46EC9F2E9EA26FD
+- macOS Intel (30.16 MB, ad-hoc codesigned):
+  URL: https://github.com/cuongneo/SweepNeo/releases/download/v1.2.3/SweepNeo_v1.2.3_macOS_Intel.dmg
+  SHA-256: D92B4A807F1FF3CC2554ABFDB2CBEC814A55C61B3A94E63D8DC2522B4F36809E
+
+## Core Features
+- Allowlist-only cache cleaning for Windows/macOS system caches, Chrome/Edge/CocCoc/Brave/Firefox/Safari/Arc, CapCut, Adobe Premiere/AE, Zalo, Telegram, Discord, Slack, VS Code, Cursor, Xcode, Homebrew, pip/npm/Cargo, and local AI caches.
+- Never touches passwords, login cookies, bookmarks, history, Keychains, iCloud/CloudKit, or personal document folders.
+- Moves cleaned items to Recycle Bin / macOS Trash by default (100% reversible).
+- 100% transparent animated Floating Broom desktop widget (Windows & macOS) in an isolated child process with parent-pid watchdog auto-exit.
+- Deep App Uninstaller (registry-verified on Windows with shell=False, /Applications + ~/Library Trash on macOS).
+- Visual Folder Tree Analyzer, Large/Old File Finder (>6m / >1y), Leftover Installer Cleaner, Dev Artifact Purge (node_modules, .venv, build, dist, target, __pycache__).
+- Startup App Manager with orphan detection and Live System Health monitor with no-admin Quick Optimize (Flush DNS, Refresh Icons/QuickLook).
+- Local-only cleanup history and bilingual Vietnamese / English UI with Dark & Light themes.
+
+## Security Architecture (v1.2.3)
+- Clean Inno Setup 6 Windows installer (--onedir --noupx + full VSVersionInfo, zero .bat/cmd/powershell/taskkill scripts, 0 Defender threats).
+- Owner-only permissions on DATA_DIR and local JSON state files via Windows ACL (`icacls /inheritance:r`) and POSIX `0700`/`0600`.
+- Atomic JSON writes (`tempfile` + `fsync` + `os.replace`).
+- Fail-closed 256-bit random session token, one-time bootstrap nonce, strict `Host`/`Origin`/`Sec-Fetch-Site` checks, strict CSP (`script-src 'self'`), and disabled Swagger/ReDoc/OpenAPI.
+- Strict SemVer `(major, minor, patch)` update comparison with opt-out via empty `no-update-check` file.
+
+## NeoC Software Ecosystem
+- KeepDriveNeo (v3.3.8): https://keepdriveneo.cuongthethoi.com/ — Local crash-safe Google Drive & Multi-Cloud manager on rclone.
+- SweepNeo (v1.2.3): https://sweepneo.cuongthethoi.com/ — Safe ad-free Windows & macOS disk cleaner.
+- TickNeo (v2.3.3): https://tickneo.cuongthethoi.com/ — AI task bridge (TickAI) & daily task manager (TickDaily).
+- FrameNeo (v2.0.0): https://frameneo.cuongthethoi.com/ — Futuristic Google Photos smart photo frame for old phones.
+- Author Blog: https://www.cuongthethoi.com/
