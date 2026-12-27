@@ -37,7 +37,7 @@
 - Strict SemVer `(major, minor, patch)` update comparison with opt-out via empty `no-update-check` file.
 
 ## NeoC Software Ecosystem
-- KeepDriveNeo (v3.3.8): https://keepdriveneo.cuongthethoi.com/ — Local crash-safe Google Drive & Multi-Cloud manager on rclone.
+- KeepDriveNeo (v3.3.9): https://keepdriveneo.cuongthethoi.com/ — Local crash-safe Google Drive & Multi-Cloud manager on rclone.
 - SweepNeo (v1.2.3): https://sweepneo.cuongthethoi.com/ — Safe ad-free Windows & macOS disk cleaner.
 - TickNeo (v2.3.3): https://tickneo.cuongthethoi.com/ — AI task bridge (TickAI) & daily task manager (TickDaily).
 - FrameNeo (v2.1.0): https://frameneo.cuongthethoi.com/ — Futuristic Google Photos smart photo frame for old phones.

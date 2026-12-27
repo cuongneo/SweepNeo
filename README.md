@@ -136,7 +136,7 @@ Tired of bloated cleaners packed with ads, background nagware, or risky permanen
 
 ## Hệ sinh thái phần mềm NeoC • NeoC Software Ecosystem
 
-- ☁️ **[KeepDriveNeo (`v3.3.8`)](https://keepdriveneo.cuongthethoi.com)** — Quản lý &amp; chuyển dữ liệu Google Drive / Đa Cloud cục bộ trên lõi Rclone, chống mất điện, 0 tốn mạng.
+- ☁️ **[KeepDriveNeo (`v3.3.9`)](https://keepdriveneo.cuongthethoi.com)** — Quản lý &amp; chuyển dữ liệu Google Drive / Đa Cloud cục bộ trên lõi Rclone, chống mất điện, 0 tốn mạng.
 - 🧹 **[SweepNeo (`v1.2.3`)](https://sweepneo.cuongthethoi.com)** — Dọn dẹp rác &amp; tối ưu máy tính an toàn cho Windows &amp; macOS, bộ cài Inno Setup 6 sạch cảnh báo diệt virus, mặc định chuyển vào Thùng rác.
 - ✅ **[TickNeo (`v2.3.3`)](https://tickneo.cuongthethoi.com)** — Nhắc việc AI (`TickAI`) &amp; Quản lý việc hằng ngày (`TickDaily`) đồng bộ Windows / macOS / iPhone PWA.
 - 🖼️ **[FrameNeo (`v2.1.0`)](https://frameneo.cuongthethoi.com)** — Khung ảnh số Google Photos tương lai cho điện thoại/máy tính bảng cũ (Android 5.0+ &amp; iPhone PWA, Remote 4G).
