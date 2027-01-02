@@ -37,9 +37,9 @@
 - Strict SemVer `(major, minor, patch)` update comparison with opt-out via empty `no-update-check` file.
 
 ## NeoC Software Ecosystem
-- KeepDriveNeo (v3.3.9): https://keepdriveneo.cuongthethoi.com/ — Local crash-safe Google Drive & Multi-Cloud manager on rclone.
+- KeepDriveNeo (v3.3.10): https://keepdriveneo.cuongthethoi.com/ — Local crash-safe Google Drive & Multi-Cloud manager on rclone.
 - SweepNeo (v1.2.3): https://sweepneo.cuongthethoi.com/ — Safe ad-free Windows & macOS disk cleaner.
-- TickNeo (v2.3.3): https://tickneo.cuongthethoi.com/ — AI task bridge (TickAI) & daily task manager (TickDaily).
+- TickNeo (v2.4.1): https://tickneo.cuongthethoi.com/ — AI task bridge (TickAI) & daily task manager (TickDaily).
 - FrameNeo (v2.1.0): https://frameneo.cuongthethoi.com/ — Futuristic Google Photos smart photo frame for old phones.
 - ScreenShield Neo (v1.0.0): https://screenshield.cuongthethoi.com/ — 100% Offline Chrome & Edge extension that auto-blurs balances, emails, API keys & chats during screen sharing (Free & $9 Lifetime Pro).
 - Sổ Thuế HKD — TaxNeo (v1.0.0): https://sothue.cuongthethoi.com/ — 100% Offline Local-First PWA for Vietnam Household Business tax 2026–2027, bank/e-commerce CSV reconciliation & ledger export (Free & 199k Lifetime Pro).
